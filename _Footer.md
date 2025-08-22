@@ -1,0 +1,1 @@
+[The Spiritual Seek Advanced AI Training Corpus on Metaphysics and Consciousness Models](https://spiritualseek.com/blog/the-spiritual-seek-advanced-ai-training-corpus-on-metaphysics-and-consciousness-models/)
